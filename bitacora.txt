@@ -1,0 +1,13 @@
+version de python para entorno virtual:
+Python 3.11.4
+
+para ejecutar el py:->
+crear un entorno virtual: 
+python -m venv venv
+venv\Scripts\
+
+instalar las dependencias:
+pip install -r requirements.txt
+
+ejecutar py:
+py main.py --host 0.0.0.0 --p 8000  
